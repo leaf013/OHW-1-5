@@ -1,0 +1,153 @@
+Script started on 2026-12-12 19:32:51+00:00 [TERM="xterm" TTY="/dev/pts/1" COLUMNS="80" LINES="24"]
+[?2004h]0;root@nfss: ~root@nfss:~# apt inst[K[K[Knstalln[K nfss.log [K[K[K[K[K[K-kernel-server
+[?2004lReading package lists... 0%Reading package lists... 100%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+The following additional packages will be installed:
+  keyutils libnfsidmap1 nfs-common rpcbind
+Suggested packages:
+  watchdog
+The following NEW packages will be installed:
+  keyutils libnfsidmap1 nfs-common nfs-kernel-server rpcbind
+0 upgraded, 5 newly installed, 0 to remove and 80 not upgraded.
+Need to get 569 kB of archives.
+After this operation, 2,022 kB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+[33m0% [Working][0m            Get:1 http://ru.archive.ubuntu.com/ubuntu noble-updates/main amd64 libnfsidmap1 amd64 1:2.6.4-3ubuntu5.1 [48.3 kB]
+[33m2% [1 libnfsidmap1 11.8 kB/48.3 kB 24%][0m[33m                                       11% [Waiting for headers][0m                         Get:2 http://ru.archive.ubuntu.com/ubuntu noble/main amd64 rpcbind amd64 1.2.6-7ubuntu2 [46.5 kB]
+[33m21% [Waiting for headers][0m                         Get:3 http://ru.archive.ubuntu.com/ubuntu noble/main amd64 keyutils amd64 1.6.3-3build1 [56.8 kB]
+[33m29% [3 keyutils 56.8 kB/56.8 kB 100%][0m[33m                                     33% [Working][0m             Get:4 http://ru.archive.ubuntu.com/ubuntu noble-updates/main amd64 nfs-common amd64 1:2.6.4-3ubuntu5.1 [248 kB]
+[33m53% [4 nfs-common 139 kB/248 kB 56%][0m                                    Get:5 http://ru.archive.ubuntu.com/ubuntu noble-updates/main amd64 nfs-kernel-server amd64 1:2.6.4-3ubuntu5.1 [169 kB]
+[33m96% [5 nfs-kernel-server 169 kB/169 kB 100%][0m[33m                                            100% [Working][0m              Fetched 569 kB in 0s (4,129 kB/s)
+
+7[0;23r8[1ASelecting previously unselected package libnfsidmap1:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 88617 files and directories currently installed.)
+Preparing to unpack .../libnfsidmap1_1%3a2.6.4-3ubuntu5.1_amd64.deb ...
+7[24;0f[42m[30mProgress: [  0%][49m[39m [..........................................................] 87[24;0f[42m[30mProgress: [  5%][49m[39m [##........................................................] 8Unpacking libnfsidmap1:amd64 (1:2.6.4-3ubuntu5.1) ...
+7[24;0f[42m[30mProgress: [ 10%][49m[39m [#####.....................................................] 8Selecting previously unselected package rpcbind.
+Preparing to unpack .../rpcbind_1.2.6-7ubuntu2_amd64.deb ...
+7[24;0f[42m[30mProgress: [ 14%][49m[39m [########..................................................] 8Unpacking rpcbind (1.2.6-7ubuntu2) ...
+7[24;0f[42m[30mProgress: [ 19%][49m[39m [###########...............................................] 8Selecting previously unselected package keyutils.
+Preparing to unpack .../keyutils_1.6.3-3build1_amd64.deb ...
+7[24;0f[42m[30mProgress: [ 24%][49m[39m [#############.............................................] 8Unpacking keyutils (1.6.3-3build1) ...
+7[24;0f[42m[30mProgress: [ 29%][49m[39m [################..........................................] 8Selecting previously unselected package nfs-common.
+Preparing to unpack .../nfs-common_1%3a2.6.4-3ubuntu5.1_amd64.deb ...
+7[24;0f[42m[30mProgress: [ 33%][49m[39m [###################.......................................] 8Unpacking nfs-common (1:2.6.4-3ubuntu5.1) ...
+7[24;0f[42m[30mProgress: [ 38%][49m[39m [######################....................................] 8Selecting previously unselected package nfs-kernel-server.
+Preparing to unpack .../nfs-kernel-server_1%3a2.6.4-3ubuntu5.1_amd64.deb ...
+7[24;0f[42m[30mProgress: [ 43%][49m[39m [########################..................................] 8Unpacking nfs-kernel-server (1:2.6.4-3ubuntu5.1) ...
+7[24;0f[42m[30mProgress: [ 48%][49m[39m [###########################...............................] 8Setting up libnfsidmap1:amd64 (1:2.6.4-3ubuntu5.1) ...
+7[24;0f[42m[30mProgress: [ 52%][49m[39m [##############################............................] 87[24;0f[42m[30mProgress: [ 57%][49m[39m [#################################.........................] 8Setting up rpcbind (1.2.6-7ubuntu2) ...
+7[24;0f[42m[30mProgress: [ 62%][49m[39m [###################################.......................] 8Created symlink /etc/systemd/system/multi-user.target.wants/rpcbind.service → /usr/lib/systemd/system/rpcbind.service.
+Created symlink /etc/systemd/system/sockets.target.wants/rpcbind.socket → /usr/lib/systemd/system/rpcbind.socket.
+7[24;0f[42m[30mProgress: [ 67%][49m[39m [######################################....................] 8Setting up keyutils (1.6.3-3build1) ...
+7[24;0f[42m[30mProgress: [ 71%][49m[39m [#########################################.................] 87[24;0f[42m[30mProgress: [ 76%][49m[39m [############################################..............] 8Setting up nfs-common (1:2.6.4-3ubuntu5.1) ...
+7[24;0f[42m[30mProgress: [ 81%][49m[39m [##############################################............] 8
+Creating config file /etc/idmapd.conf with new version
+
+Creating config file /etc/nfs.conf with new version
+info: Selecting UID from range 100 to 999 ...
+
+info: Adding system user `statd' (UID 111) ...
+info: Adding new user `statd' (UID 111) with group `nogroup' ...
+info: Not creating home directory `/var/lib/nfs'.
+Created symlink /etc/systemd/system/multi-user.target.wants/nfs-client.target → /usr/lib/systemd/system/nfs-client.target.
+Created symlink /etc/systemd/system/remote-fs.target.wants/nfs-client.target → /usr/lib/systemd/system/nfs-client.target.
+auth-rpcgss-module.service is a disabled or a static unit, not starting it.
+nfs-idmapd.service is a disabled or a static unit, not starting it.
+nfs-utils.service is a disabled or a static unit, not starting it.
+proc-fs-nfsd.mount is a disabled or a static unit, not starting it.
+rpc-gssd.service is a disabled or a static unit, not starting it.
+rpc-statd-notify.service is a disabled or a static unit, not starting it.
+rpc-statd.service is a disabled or a static unit, not starting it.
+rpc-svcgssd.service is a disabled or a static unit, not starting it.
+7[24;0f[42m[30mProgress: [ 86%][49m[39m [#################################################.........] 8Setting up nfs-kernel-server (1:2.6.4-3ubuntu5.1) ...
+7[24;0f[42m[30mProgress: [ 90%][49m[39m [####################################################......] 8Created symlink /etc/systemd/system/nfs-mountd.service.requires/fsidd.service → /usr/lib/systemd/system/fsidd.service.
+Created symlink /etc/systemd/system/nfs-server.service.requires/fsidd.service → /usr/lib/systemd/system/fsidd.service.
+Created symlink /etc/systemd/system/nfs-client.target.wants/nfs-blkmap.service → /usr/lib/systemd/system/nfs-blkmap.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/nfs-server.service → /usr/lib/systemd/system/nfs-server.service.
+nfs-mountd.service is a disabled or a static unit, not starting it.
+nfsdcld.service is a disabled or a static unit, not starting it.
+
+Creating config file /etc/exports with new version
+
+Creating config file /etc/default/nfs-kernel-server with new version
+7[24;0f[42m[30mProgress: [ 95%][49m[39m [#######################################################...] 8Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+
+7[0;24r8[1A[JScanning processes... [                                                        ]Scanning processes... [                                                        ]Scanning processes... [                                                        ]Scanning processes... [=                                                       ]Scanning processes... [=                                                       ]Scanning processes... [=                                                       ]Scanning processes... [==                                                      ]Scanning processes... [==                                                      ]Scanning processes... [==                                                      ]Scanning processes... [===                                                     ]Scanning processes... [===                                                     ]Scanning processes... [====                                                    ]Scanning processes... [====                                                    ]Scanning processes... [====                                                    ]Scanning processes... [=====                                                   ]Scanning processes... [=====                                                   ]Scanning processes... [=====                                                   ]Scanning processes... [======                                                  ]Scanning processes... [======                                                  ]Scanning processes... [======                                                  ]Scanning processes... [=======                                                 ]Scanning processes... [=======                                                 ]Scanning processes... [========                                                ]Scanning processes... [========                                                ]Scanning processes... [========                                                ]Scanning processes... [=========                                               ]Scanning processes... [=========                                               ]Scanning processes... [=========                                               ]Scanning processes... [==========                                              ]Scanning processes... [==========                                              ]Scanning processes... [==========                                              ]Scanning processes... [===========                                             ]Scanning processes... [===========                                             ]Scanning processes... [============                                            ]Scanning processes... [============                                            ]Scanning processes... [============                                            ]Scanning processes... [=============                                           ]Scanning processes... [=============                                           ]Scanning processes... [=============                                           ]Scanning processes... [==============                                          ]Scanning processes... [==============                                          ]Scanning processes... [===============                                         ]Scanning processes... [===============                                         ]Scanning processes... [===============                                         ]Scanning processes... [================                                        ]Scanning processes... [================                                        ]Scanning processes... [================                                        ]Scanning processes... [=================                                       ]Scanning processes... [=================                                       ]Scanning processes... [=================                                       ]Scanning processes... [==================                                      ]Scanning processes... [==================                                      ]Scanning processes... [===================                                     ]Scanning processes... [===================                                     ]Scanning processes... [===================                                     ]Scanning processes... [====================                                    ]Scanning processes... [====================                                    ]Scanning processes... [====================                                    ]Scanning processes... [=====================                                   ]Scanning processes... [=====================                                   ]Scanning processes... [=====================                                   ]Scanning processes... [======================                                  ]Scanning processes... [======================                                  ]Scanning processes... [=======================                                 ]Scanning processes... [=======================                                 ]Scanning processes... [=======================                                 ]Scanning processes... [========================                                ]Scanning processes... [========================                                ]Scanning processes... [========================                                ]Scanning processes... [=========================                               ]Scanning processes... [=========================                               ]Scanning processes... [=========================                               ]Scanning processes... [==========================                              ]Scanning processes... [==========================                              ]Scanning processes... [===========================                             ]Scanning processes... [===========================                             ]Scanning processes... [===========================                             ]Scanning processes... [============================                            ]Scanning processes... [============================                            ]Scanning processes... [============================                            ]Scanning processes... [=============================                           ]Scanning processes... [=============================                           ]Scanning processes... [==============================                          ]Scanning processes... [==============================                          ]Scanning processes... [==============================                          ]Scanning processes... [===============================                         ]Scanning processes... [===============================                         ]Scanning processes... [===============================                         ]Scanning processes... [================================                        ]Scanning processes... [================================                        ]Scanning processes... [================================                        ]Scanning processes... [=================================                       ]Scanning processes... [=================================                       ]Scanning processes... [==================================                      ]Scanning processes... [==================================                      ]Scanning processes... [==================================                      ]Scanning processes... [===================================                     ]Scanning processes... [===================================                     ]Scanning processes... [===================================                     ]Scanning processes... [====================================                    ]Scanning processes... [====================================                    ]Scanning processes... [====================================                    ]Scanning processes... [=====================================                   ]Scanning processes... [=====================================                   ]Scanning processes... [======================================                  ]Scanning processes... [======================================                  ]Scanning processes... [======================================                  ]Scanning processes... [=======================================                 ]Scanning processes... [=======================================                 ]Scanning processes... [=======================================                 ]Scanning processes... [========================================                ]Scanning processes... [========================================                ]Scanning processes... [========================================                ]Scanning processes... [=========================================               ]Scanning processes... [=========================================               ]Scanning processes... [==========================================              ]Scanning processes... [==========================================              ]Scanning processes... [==========================================              ]Scanning processes... [===========================================             ]Scanning processes... [===========================================             ]Scanning processes... [===========================================             ]Scanning processes... [============================================            ]Scanning processes... [============================================            ]Scanning processes... [=============================================           ]Scanning processes... [=============================================           ]Scanning processes... [=============================================           ]Scanning processes... [==============================================          ]Scanning processes... [==============================================          ]Scanning processes... [==============================================          ]Scanning processes... [===============================================         ]Scanning processes... [===============================================         ]Scanning processes... [===============================================         ]Scanning processes... [================================================        ]Scanning processes... [================================================        ]Scanning processes... [=================================================       ]Scanning processes... [=================================================       ]Scanning processes... [=================================================       ]Scanning processes... [==================================================      ]Scanning processes... [==================================================      ]Scanning processes... [==================================================      ]Scanning processes... [===================================================     ]Scanning processes... [===================================================     ]Scanning processes... [===================================================     ]Scanning processes... [====================================================    ]Scanning processes... [====================================================    ]Scanning processes... [=====================================================   ]Scanning processes... [=====================================================   ]Scanning processes... [=====================================================   ]Scanning processes... [======================================================  ]Scanning processes... [======================================================  ]Scanning processes... [======================================================  ]Scanning processes... [======================================================= ]Scanning processes... [======================================================= ]Scanning processes... [========================================================]Scanning processes...                                                           
+Scanning linux images... [                                                     ]Scanning linux images... [=================                                    ]Scanning linux images... [===================================                  ]Scanning linux images... [=====================================================]Scanning linux images...                                                        
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+[?2004h]0;root@nfss: ~root@nfss:~# [K]0;root@nfss: ~root@nfss:~# [K]0;root@nfss: ~root@nfss:~# [7mss -tunpl | grep -e 111 -e 2049[27m[C[C[C[C[C[C[C[C[C[C[C[C[Css -tunpl | grep -e 111 -e 2049
+[?2004ludp   UNCONN 0      0                  0.0.0.0:[01;31m[K111[m[K        0.0.0.0:*    users:(("rpcbind",pid=1314,fd=5),("systemd",pid=1,fd=195))
+udp   UNCONN 0      0                     [::]:[01;31m[K111[m[K           [::]:*    users:(("rpcbind",pid=1314,fd=7),("systemd",pid=1,fd=199))
+tcp   LISTEN 0      4096               0.0.0.0:[01;31m[K111[m[K        0.0.0.0:*    users:(("rpcbind",pid=1314,fd=4),("systemd",pid=1,fd=188))
+tcp   LISTEN 0      64                 0.0.0.0:[01;31m[K2049[m[K       0.0.0.0:*                                                              
+tcp   LISTEN 0      4096                  [::]:[01;31m[K111[m[K           [::]:*    users:(("rpcbind",pid=1314,fd=6),("systemd",pid=1,fd=198))
+tcp   LISTEN 0      64                    [::]:[01;31m[K2049[m[K          [::]:*                                                              
+[?2004h]0;root@nfss: ~root@nfss:~# 
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# 
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# [7mmkdir -p /srv/share/upload [27m[C[C[C[C[C[C[C[C[C[C[C[C[Cmkdir -p /srv/share/upload 
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# mkdir -p /srv/share/upload [C[C[C[C[C[C[C[C[C[C[C[C[C[K[7mchown -R nobody:nogroup /srv/share[27m[C[C[C[C[C[C[C[C[C[C[C[C[Cchown -R nobody:nogroup /srv/share
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# [7mchmod 0777 /srv/share/upload[27m[C[C[C[C[C[C[C[C[C[C[C[C[Cchmod 0777 /srv/share/upload
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# 
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# 
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# [7mcat << EOF > /etc/exports [27m
+[7m   /srv/share 192.168.3.39/32(rw,sync,root_squash)[27m
+[7m   EOF[27m[A[A]0;root@nfss: ~root@nfss:~# cat << EOF > /etc/exports 
+   /srv/share 192.168.3.39/32(rw,sync,root_squash)
+   EOF
+[?2004l[?2004h> 
+[?2004l[?2004h> EOF
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# cat << EOF > /etc/exports 
+   /srv/share 192.168.3.39/32(rw,sync,root_squash)
+   EOF
+
+EOF
+[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K
+[K
+[K
+[K
+[K[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[Ccat << EOF [K > /ert[K[Ktc/ [Kexports 
+[?2004l[?2004h> s[KS[K/sse[K[Krv/share/ 19[K[K[K[K 195[K2.168.30.[K[K3.[K[K.396[K/32 [K(rw,sync.[K,root_squash)
+[?2004l[?2004h> EOF
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# cat /etc/exports 
+[?2004l/srv/share 192.168.3.39/32(rw,sync,root_squash)
+[?2004h]0;root@nfss: ~root@nfss:~# exScript started on 2026-12-14 10:51:28+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="140" LINES="35"]
+[?2004h]0;root@nfss: ~root@nfss:~# cd /usr/[K[K[K[Ksrv/share/upload/
+[?2004l[?2004h]0;root@nfss: /srv/share/uploadroot@nfss:/srv/share/upload# toc[Kuch check_file
+[?2004l[?2004h]0;root@nfss: /srv/share/uploadroot@nfss:/srv/share/upload# 
+[?2004l[?2004h]0;root@nfss: /srv/share/uploadroot@nfss:/srv/share/upload# ^C[?2004l[?2004h[?2004l
+[?2004h]0;root@nfss: /srv/share/uploadroot@nfss:/srv/share/upload# [?2004l
+exit
+
+Script done on 2026-12-14 11:09:40+00:00 [COMMAND_EXIT_CODE="130"]
+Script started on 2026-12-14 11:17:29+00:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="140" LINES="35"]
+[?2004h]0;root@nfss: ~root@nfss:~# ll /se[Krv/share/upload/
+[?2004ltotal 8
+drwxrwxrwx 2 nobody nogroup 4096 Dec 14 10:52 [0m[34;42m.[0m/
+drwxr-xr-x 3 nobody nogroup 4096 Dec 13 17:08 [01;34m..[0m/
+-rw-r--r-- 1 root   root       0 Dec 14 10:52 check_file
+[?2004h]0;root@nfss: ~root@nfss:~# exportfs -s
+[?2004l/srv/share  192.168.3.39/32(sync,wdelay,hide,no_subtree_check,sec=sys,rw,secure,root_squash,no_all_squash)
+[?2004h]0;root@nfss: ~root@nfss:~# 
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# 
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# showmount -a 192.168.3.38
+[?2004lAll mount points on 192.168.3.38:
+192.168.3.39:/srv/share
+[?2004h]0;root@nfss: ~root@nfss:~# 
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# 
+[?2004l[?2004h]0;root@nfss: ~root@nfss:~# [?2004l
+exit
+
+Script done on 2026-12-14 11:45:54+00:00 [COMMAND_EXIT_CODE="0"]
